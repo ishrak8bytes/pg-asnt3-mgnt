@@ -37,7 +37,6 @@ FROM events e
 WHERE e.available_seats >= 1
 AND e.category = 'tech'
 AND e.date >= '2027-02-01 09:00:00+06'
-AND e.location IN ('Dhaka', 'Online')
 ORDER BY e.date ASC, e.id ASC;
 
 -- Query 4
