@@ -139,22 +139,7 @@ To achieve the required order, the query was ordered in `ascending` order based 
 ### Query 4: Ticket sales and revenue with GROUP BY and HAVING
 Requirement:
 Report only events with more than two confirmed bookings. For each qualifying event, show its ID, title, number of confirmed bookings, total tickets sold, and revenue from confirmed bookings. Keep events with the same title separate. Show the highest revenue first. If two events have the same revenue, show the smaller event ID first.
-```
-SELECT 
-  e.id AS event_id, 
-  e.title,
-  COUNT(b.id) as confirmed_bookings,
-  SUM(b.tickets_booked) as tickets_sold,
-  SUM(b.total_price) as revenue
-FROM events e
-INNER JOIN bookings b
-ON b.event_id = e.id
-WHERE b.status = 'confirmed'
-GROUP BY e.id
-HAVING COUNT(b.id) > 2
-ORDER BY revenue DESC, e.id ASC;
 
-```
 Explanation:
 To calculate the revenue, `bookings` and `events` are joined together and filter to have the confirmed events only.
 Necessary aggregate functions such as SUM, COUNT are used to calculate the number of confirmed bookings, tickets sold and revenue and then grouped by event's id so the event with same title are kept separated. To keep the events with more than two confirmed bookings, `HAVING` clause is used and then to ge the required order, `revenue` was ordered in `descending` and id as `ascending`.
