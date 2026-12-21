@@ -170,8 +170,9 @@ Necessary aggregate functions such as SUM, COUNT are used to calculate the numbe
 ---
 
 ## Viva Video
-To do
+Drive Link: https://drive.google.com/drive/folders/1PSsZweiOeZExhjSsak_7eKCiQGhWr8oE?usp=sharing
+
 ---
 
 ## Conclusion
-To do
+This assignment covers all the fundamentals and necessary knowledge required to understand database systems and shows how an event management is done using three related tables and queried with joins, existence check, filters and grouped reports.
