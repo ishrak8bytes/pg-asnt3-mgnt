@@ -175,4 +175,4 @@ Drive Link: https://drive.google.com/drive/folders/1PSsZweiOeZExhjSsak_7eKCiQGhW
 ---
 
 ## Conclusion
-This assignment covers all the fundamentals and necessary knowledge required to understand database systems and shows how an event management is done using three related tables and queried with joins, existence check, filters and grouped reports.
+This assignment covers all the fundamentals and necessary knowledge required to understand database systems and shows how an event management is done using three related tables and queried with joins, existence check, filters and grouped reports..
